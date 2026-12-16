@@ -6,15 +6,15 @@ Informatik-Student an der TU Darmstadt mit Schwerpunkt auf Web- und App-Entwickl
  
 | Projekt | Beschreibung | Tech | Live |
 |---|---|---|---|
-| 💪 [**Workout Hero**](https://github.com/Elhemsho/WorkoutHero) | Fitness-App, die Wiederholungen per Kamera und Pose-Tracking zählt | Flutter · ML Kit · Supabase | – |
-| 🃏 [**ONU**](https://github.com/Elhemsho/Onu) | Online-Kartenspiel für 2–8 Spieler mit Echtzeit-Multiplayer und Host-Migration | JavaScript · Supabase Realtime | ▶️ [Spielen](https://hennesonu.netlify.app/) |
-| 🟩 [**WÖRDLE**](https://github.com/Elhemsho/Wordle) | Wordle auf Deutsch und Englisch mit Accounts, Bestenliste und Duellen | JavaScript · Supabase | ▶️ [Spielen](https://henneswordle.netlify.app) |
-| 🎵 [**Song Guesser**](https://github.com/Elhemsho/Song-Guesser) | Musik-Quiz mit eigenen Spotify-Playlists | JavaScript · Spotify API · OAuth PKCE | – |
-| 🐔 [**Spielhenne**](https://github.com/Elhemsho/Spielhenne) | Sammlung von 9 Browser-Spielen ohne Frameworks | Vanilla JavaScript | ▶️ [Spielen](https://elhemsho.github.io/Spielhenne/) |
+| [**Workout Hero**](https://github.com/Elhemsho/WorkoutHero) | Fitness-App, die Wiederholungen per Kamera und Pose-Tracking zählt | Flutter · ML Kit · Supabase | – |
+| [**ONU**](https://github.com/Elhemsho/Onu) | Online-Kartenspiel für 2–8 Spieler mit Echtzeit-Multiplayer und Host-Migration | JavaScript · Supabase Realtime | [Spielen](https://hennesonu.netlify.app/) |
+| [**WÖRDLE**](https://github.com/Elhemsho/Wordle) | Wordle auf Deutsch und Englisch mit Accounts, Bestenliste und Duellen | JavaScript · Supabase | [Spielen](https://henneswordle.netlify.app) |
+| [**Song Guesser**](https://github.com/Elhemsho/Song-Guesser) | Musik-Quiz mit eigenen Spotify-Playlists | JavaScript · Spotify API · OAuth PKCE | – |
+| [**Spielhenne**](https://github.com/Elhemsho/Spielhenne) | Sammlung von 9 Browser-Spielen ohne Frameworks | Vanilla JavaScript | [Spielen](https://elhemsho.github.io/Spielhenne/) |
  
 ### 🎓 Studienprojekt
  
-👾 **Gamemon** – Serious Game im Stil von Pokémon (Unity, WebGL), Projektseminar im 5er-Team an der TU Darmstadt. Das Team hat den zweiten Akt des Spiels entwickelt und es an Moodle angebunden, sodass im Spiel verdiente Abzeichen im Kurs erscheinen.
+**Gamemon** – Serious Game im Stil von Pokémon (Unity, WebGL), Projektseminar im 5er-Team an der TU Darmstadt. Das Team hat den zweiten Akt des Spiels entwickelt und es an Moodle angebunden, sodass im Spiel verdiente Abzeichen im Kurs erscheinen.
 Mein Schwerpunkt: **Regionen und Story** – Level- und Quest-Design der Regionen inklusive NPCs, Dialogen, Rätseln und Bosskämpfen. *(Repository nicht öffentlich)*
  
 ### 🛠️ Tools & Technologien
@@ -23,6 +23,6 @@ Web (HTML, CSS, JavaScript) · Supabase · Unity · Git · KI-gestützte Entwick
  
 ### 📫 Kontakt
  
-💼 [LinkedIn](https://www.linkedin.com/in/henrik-seebach)
+[LinkedIn](https://www.linkedin.com/in/henrik-seebach)
  
  
