@@ -19,7 +19,7 @@ Mein Schwerpunkt: **Regionen und Story** – Level- und Quest-Design der Regione
  
 ### Tools & Technologien
  
-Web (HTML, CSS, JavaScript) · Flutter · Supabase · Unity · Git · KI-gestützte Entwicklung
+Web (HTML, CSS, JavaScript) · Supabase · Unity · Git · KI-gestützte Entwicklung
  
 ### Kontakt
  
