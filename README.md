@@ -23,5 +23,5 @@ Web (HTML, CSS, JavaScript) · Flutter · Supabase · Unity · Git · KI-gestüt
  
 ### Kontakt
  
-[LinkedIn](https://www.linkedin.com/in/DEIN-PROFIL)
+[LinkedIn](www.linkedin.com/in/henrik-seebach)
  
